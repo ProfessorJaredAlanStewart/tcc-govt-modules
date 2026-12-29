@@ -13,6 +13,14 @@ in `tools/election_2026_update.py`.
 
 The index page now shows the date of the last content update.
 
+## Special Trek link (added Dec. 29, 2026)
+
+The index has a "Special Trek" card for *Focus on Fort Worth: Local Politics in
+Tarrant County*. The trek lives in the Texas repository; this index links to it
+with `?from=federal`, which switches its back link to this index and shows a
+short note for Federal students. The integrity verifier's Texas list now
+includes that trek and Texas Chapters 16 to 18.
+
 ## Verify in January 2027
 
 - **Speaker.** The House votes January 3, 2027. Chapter 11 says Democrats

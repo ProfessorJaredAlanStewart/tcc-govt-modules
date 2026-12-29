@@ -4,6 +4,8 @@ Interactive HTML learning modules for **GOVT 2305 (Federal Government)** at Tarr
 
 Sister repository: [Texas Government Trailblazer Trek](https://github.com/ProfessorJaredAlanStewart/texas-govt-modules) (GOVT 2306).
 
+**Special Trek.** The index also links to *Focus on Fort Worth: Local Politics in Tarrant County*, an optional local case study (2,115 points, about 90 minutes). It is not copied into this repository. The card opens the single copy hosted with the Texas trek, with `?from=federal` so the back link returns here. Its completion code verifies in `tools/integrity_verifier.html` like any chapter.
+
 ---
 
 ## For Students
